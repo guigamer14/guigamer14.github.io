@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto mBot | Guilherme Tavares</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <!-- NAVIGATION --
+    <nav>
+        <div class="container">
+            <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
+        </div>
+    </nav>-->
+
+        <!-- NAVIGATION MENU -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html#top" class="text-gradient">Guilherme Tavares</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#top">Entrada</a></li>
+                <li><a href="#overview">mBot</a></li>
+                <li><a href="#spec">Como funciona</a></li>
+                <li><a href="project2.html">Projeto HTML</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- PROJECT HEADER -->
+    <header id="project-header">
+        <br>
+        <div class="container">
+            <h1 class="project-title">mBot <span class="text-gradient">robô que se desvia de obstáculos</span></h1>
+            <p class="project-tagline">Um robô educativo programado em blocos para andar sozinho e evitar obstáculos, apresentado a alunos do 3.º ano.</p>
+        </div>
+    </header>
+
+    <!-- OVERVIEW SECTION -->
+    <section id="overview">
+        <div class="container">
+            <div class="grid-2col">
+                <div>
+                    <h2 class="section-title-2">mBot</h2>
+                    <p style="margin-bottom: 1.5rem;">O mBot é um robô educacional da Makeblock, criado para ensinar programação, eletrónica e robótica a crianças e iniciantes de forma lúdica. Através da metodologia STEAM (Ciência, Tecnologia, Engenharia, Artes e Matemática), permite que qualquer pessoa construa e programe o seu próprio robô de raiz.</p>
+                    <p>Para este trabalho, programei o mBot2 para andar sozinho e usar o sensor de ultrassons para detetar obstáculos. No fim, apresentámos o robô a turmas do 3.º ano da Escola Básica Alice Vieira, onde explicámos como funcionava e os mais novos puderam vê-lo a mexer-se.</p>
+                </div>
+                <div class="media-box">
+                    <!-- Replace with an actual image of your mBot -->
+                    <img src="images/MakeBlock-mBot2-4.webp" alt="mBot Robot Setup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SPECIFICATIONS (GRADIENT BANNER) -->
+    <section  id="spec" class="gradient-banner">
+        <div class="container">
+            <div class="grid-2col">
+                <div class="media-box2" style="color: #333;">
+                    <!-- Replace with a snippet of blockly code or Arduino IDE C++ code -->
+                    <img src="images/mBot_code.png" alt="Code Logic Screenshot">
+                </div>
+                <div>
+                    <h2 class="section-title-2" style="color: #fff;">Como funciona</h2>
+                    <p>O mBot2 é controlado pela placa CyberPi e foi programado em blocos no mBlock. Quando carrego no botão A, o robô começa a andar: se não tiver nada à frente, anda mais depressa (100 RPM); se detetar um objeto a menos de 20 cm, vira 90° para a esquerda para o evitar; se detetar algo mas com alguma distância, abranda (50 RPM). O botão B serve para parar o robô.</p>
+                    
+                    <ul class="spec-list">
+                        <li><span></span> <strong style="color: #fff;">Sensor de ultrassons — mede a distância aos obstáculos</strong></li>
+                        <li><span></span> <strong style="color: #fff;">2 motores com encoder — controlam a velocidade em RPM</strong></li>
+                        <li><span></span> <strong style="color: #fff;">Botões A e B — iniciar e parar</strong></li>
+                        <li><span></span> <strong style="color: #fff;">Programado em blocos no mBlock</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="back-link">&larr; Voltar ao início</a>
+        </div>
+    </nav>
+
+    <!-- FOOTER -->
+    <footer>
+        <a rel="noreferrer" href="#top" class="back-to-top">
+            <i class="fa fa-2x fa-angle-up" aria-hidden="true"></i>
+        </a>
+        <div class="container">
+            <p>&copy; 2026 - Portfolio Guilherme Tavares</p>
+        </div>
+    </footer>
+
+</body>
+</html>
