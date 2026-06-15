@@ -3,151 +3,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Guilherme Tavares | Programador</title>
+    <title>Projeto mBot | Guilherme Tavares</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
-        
-    <!-- NAVIGATION MENU -->
-    <nav class="main-nav" id="nav">
+
+    <!-- NAVIGATION --
+    <nav>
+        <div class="container">
+            <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
+        </div>
+    </nav>-->
+
+        <!-- NAVIGATION MENU -->
+    <nav class="main-nav">
         <div class="container nav-container">
             <div class="nav-logo">
-                <a href="#hero" class="text-gradient">Guilherme Tavares</a>
+                <a href="index.html#top" class="text-gradient">Guilherme Tavares</a>
             </div>
             <ul class="nav-links">
                 <li><a href="index.html#top">Entrada</a></li>
-                <li><a href="#about">Sobre Mim</a></li>
-                <li><a href="#projects">Projetos</a></li>
-                <li><a href="#contact">Contatos</a></li>
+                <li><a href="#overview">mBot</a></li>
+                <li><a href="#spec">Como funciona</a></li>
+                <li><a href="project2.html">Projeto HTML</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- HERO SECTION -->
-    <section id="hero">
-        <div class="container">
-            <h1 class="hero-title">
-                Olá, o meu nome é  <span class="text-gradient">Guilherme Tavares</span><br>
-                Eu sou um programador.
-            </h1>
-            <a href="#about" class="btn btn-main" style="text-align: center;">
-                <i class="fa fa-2x fa-angle-down" aria-hidden="true" style="font-weight: bold; font-size: xx-large;"></i>
-            </a>
-
-        </div>
-        <div class="hero-spacer"></div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about">
-        <br>
+    <!-- PROJECT HEADER -->
+    <header id="project-header">
         <br>
         <div class="container">
-            <h2 class="section-title">Sobre mim </h2>
-            <div class="about-wrapper">
-                <div class="about-image">
-                    <!-- Replace with your own profile image url -->
-                    <img src="images/gui.jpg" alt="Profile Picture">
-                </div>
-                <div class="about-info">
-                    <p>
-                       Gosto de programar, estar com amigos e viajar.
-                    </p>
-                    <p>
-                       Ando no 10.º ano do curso profissional de Informática. Foi aqui que comecei mesmo a programar e percebi rápido que era uma área de que gosto, principalmente a parte de resolver problemas e de ver o código a funcionar no fim.
-                    </p>
-                    <a href="images/resume.pdf" target="_blank" class="btn btn-inverse">Ver resumo</a>
-                </div>
-            </div>
+            <h1 class="project-title">mBot <span class="text-gradient">robô que se desvia de obstáculos</span></h1>
+            <p class="project-tagline">Um robô educativo programado em blocos para andar sozinho e evitar obstáculos, apresentado a alunos do 3.º ano.</p>
         </div>
-    </section>
+    </header>
 
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
+    <!-- OVERVIEW SECTION -->
+    <section id="overview">
         <div class="container">
-            <h2 class="section-title">Projetos</h2>
-
-            <!-- Project 1 -->
-            <div class="project-row">
-                <div class="project-info">
-                    <h3>mBot</h3>
-                    <p>O mBot2 é um robô educativo da Makeblock. Neste projeto programei-o para andar sozinho e desviar-se de obstáculos, e depois apresentei o trabalho a turmas do 3.º ano da Escola Básica Alice Vieira.</p>
-                    <a href="project1.html" class="btn btn-main" title="Saber mais sobre o projeto">Saber mais</a>
+            <div class="grid-2col">
+                <div>
+                    <h2 class="section-title-2">mBot</h2>
+                    <p style="margin-bottom: 1.5rem;">O mBot é um robô educacional da Makeblock, criado para ensinar programação, eletrónica e robótica a crianças e iniciantes de forma lúdica. Através da metodologia STEAM (Ciência, Tecnologia, Engenharia, Artes e Matemática), permite que qualquer pessoa construa e programe o seu próprio robô de raiz.</p>
+                    <p>Para este trabalho, programei o mBot2 para andar sozinho e usar o sensor de ultrassons para detetar obstáculos. No fim, apresentámos o robô a turmas do 3.º ano da Escola Básica Alice Vieira, onde explicámos como funcionava e os mais novos puderam vê-lo a mexer-se.</p>
                 </div>
-                <div class="project-image">
-                    <a href="project1.html">
-                        <img src="images/MakeBlock-mBot2-4.webp" alt="Projeto mBot" title="Projeto mBot">
-                    </a>
+                <div class="media-box">
+                    <!-- Replace with an actual image of your mBot -->
+                    <img src="images/MakeBlock-mBot2-4.webp" alt="mBot Robot Setup">
                 </div>
             </div>
-
-            <!-- Project 2 -->
-            <div class="project-row">
-                <div class="project-info">
-                    <h3>HTML</h3>
-                    <p>Este site de portefólio foi o meu segundo projeto. Construí a página de raiz em HTML e CSS, com um design responsivo que se adapta ao telemóvel e ao computador.</p>
-                    <a href="project2.html" class="btn btn-main" title="Saber mais sobre o projeto">Saber mais</a>
-                </div>
-                <div class="project-image">
-                    <a href="project2.html">
-                        <img src="images/project.jpg" alt="Projeto HTML" title="Projeto HTML">
-                    </a>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact">
+    <!-- TECHNICAL SPECIFICATIONS (GRADIENT BANNER) -->
+    <section  id="spec" class="gradient-banner">
         <div class="container">
-            <h2 class="section-title" style="margin-bottom: 2rem;">Contato</h2>
-            <p>Se quiserem falar comigo sobre algum projeto ou trabalho, podem contactar-me por email.</p>
-            <a href="mailto:155663@aeolivais.pt" class="btn btn-inverse">Vamos falar?</a>
+            <div class="grid-2col">
+                <div class="media-box2" style="color: #333;">
+                    <!-- Replace with a snippet of blockly code or Arduino IDE C++ code -->
+                    <img src="images/mBot_code.png" alt="Code Logic Screenshot">
+                </div>
+                <div>
+                    <h2 class="section-title-2" style="color: #fff;">Como funciona</h2>
+                    <p>O mBot2 é controlado pela placa CyberPi e foi programado em blocos no mBlock. Quando carrego no botão A, o robô começa a andar: se não tiver nada à frente, anda mais depressa (100 RPM); se detetar um objeto a menos de 20 cm, vira 90° para a esquerda para o evitar; se detetar algo mas com alguma distância, abranda (50 RPM). O botão B serve para parar o robô.</p>
+                    
+                    <ul class="spec-list">
+                        <li><span></span> <strong style="color: #fff;">Sensor de ultrassons — mede a distância aos obstáculos</strong></li>
+                        <li><span></span> <strong style="color: #fff;">2 motores com encoder — controlam a velocidade em RPM</strong></li>
+                        <li><span></span> <strong style="color: #fff;">Botões A e B — iniciar e parar</strong></li>
+                        <li><span></span> <strong style="color: #fff;">Programado em blocos no mBlock</strong></li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
+
+    
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+            <a href="index.html" class="back-link">&larr; Voltar ao início</a>
+        </div>
+    </nav>
 
     <!-- FOOTER -->
     <footer>
+        <a rel="noreferrer" href="#top" class="back-to-top">
+            <i class="fa fa-2x fa-angle-up" aria-hidden="true"></i>
+        </a>
         <div class="container">
-            <a rel="noreferrer" href="#top" class="back-to-top"> 
-                <i class="fa fa-2x fa-angle-up" aria-hidden="true"></i> 
-            </a>
-            <div class="social-links"> 
-                <a rel="noreferrer" href="https://github.com/guigamer14" target="_blank" rel="noopener noreferrer"> 
-                    <i class="fa fa-github fa-inverse"></i> 
-                </a>
-            </div>
             <p>&copy; 2026 - Portfolio Guilherme Tavares</p>
         </div>
     </footer>
 
-<script>
-    const heroContent = document.getElementById('hero');
-    const navContent = document.getElementById('nav');
-    navContent.style.opacity = 0;
-    window.addEventListener('scroll', () => {
-        
-        // Get the current scroll position
-        let scrollTop = window.scrollY;
-        // Get the total height of the hero section
-        let heroHeight = window.innerHeight;
-
-        // Calculate opacity (1 at the top, 0 when scrolled past the hero)
-        let opacityValue = 1 - (scrollTop / (heroHeight * 0.8));
-
-        // Apply the fade and a slight upward push effect
-        if (opacityValue >= 0) {
-            heroContent.style.opacity = opacityValue;
-            heroContent.style.transform = `translateY(${scrollTop * 0.4}px)`;
-            navContent.style.opacity = 0;
-        } else {
-            heroContent.style.opacity = 0;
-            navContent.style.opacity = 1;
-        }
-    });
-</script>
 </body>
 </html>

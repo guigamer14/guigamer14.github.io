@@ -1,120 +1,487 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto HTML | Guilherme Tavares</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body>
+/* --- Reset & Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 
-    <!-- NAVIGATION 
-    <nav>
-        <div class="container">
-            <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
-        </div>
-    </nav> -->
+html {
+    scroll-behavior: smooth;
+}
 
-            
-    <!-- NAVIGATION MENU -->
-    <nav class="main-nav">
-        <div class="container nav-container">
-            <div class="nav-logo">
-                <a href="index.html#top" class="text-gradient">Guilherme Tavares</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="index.html#top">Entrada</a></li>
-                <li><a href="#project-header">Apresentação</a></li>
-                <li><a href="#features">Funcionalidades</a></li>
-                <li><a href="#style-guide">Tecnologias</a></li>
-                <li><a href="project1.html">Projeto mBot</a></li>
-            </ul>
-        </div>
-    </nav>
+body {
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+}
 
-    <!-- PROJECT HEADER -->
-    <header id="project-header">
-        <div class="container">
-            <br>
-        </div>
-        <div class="container">
-            <h1 class="project-title">Página de <span class="text-gradient">Portefólio em HTML e CSS</span></h1>
-            <p class="project-tagline">Um site pessoal e responsivo, feito de raiz só com HTML e CSS, sem usar frameworks.</p>
-        </div>
-    </header>
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
 
-    <!-- DETAIL FEATURES -->
-    <section id="features">
-        <div class="container" >
-            
-            <!-- Feature 1 -->
-            <div class="feature-showcase" id="grid">
-                <div class="feature-text">
-                    <h2 class="section-title-2">Estrutura com CSS Grid</h2>
-                    <p style="margin-bottom: 1.5rem;">Usei o CSS Grid e o Flexbox para organizar as várias secções da página, de forma a que os conteúdos fiquem bem alinhados no computador e se reorganizem sozinhos em ecrãs mais pequenos.</p>
-                    <p>Não usei nenhuma framework nem biblioteca externa, por isso o site fica leve e fui eu a escrever todo o código.</p>
-                </div>
-                <div class="browser-mockup">
-                    <!-- Replace with screenshot of your web layout -->
-                    <img src="images/css-grid.png" alt="Desktop Mockup">
-                </div>
-            </div>
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
 
-            <!-- Feature 2 (Reversed layout) -->
-            <div class="feature-showcase reverse" id="flex">
-                <div class="feature-text">
-                    <h2 class="section-title-2">Design Responsivo</h2>
-                    <p style="margin-bottom: 1.5rem;">O site adapta-se ao tamanho do ecrã com media queries do CSS. A versão base está feita para computador e, quando o ecrã fica mais pequeno (telemóvel), as secções que estavam lado a lado passam a ficar umas por baixo das outras.</p>
-                    <p>Os tamanhos de letra usam unidades relativas (rem), por isso o texto também se ajusta e continua legível em ecrãs mais pequenos.</p>
-                </div>
-                <div class="browser-mockup">
-                    <!-- Replace with responsive / mobile view screenshot -->
-                    <img src="images/responsive.jpg" alt="Mobile Mockup">
-                </div>
-            </div>
+.btn-main {
+    border-image: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    border-image-slice: 1;
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
 
-        </div>
-    </section>
+.btn-main:hover {
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    -webkit-text-fill-color: #fff;
+}
 
-    <!-- TECH SPECS / STYLE GUIDE -->
-    <section id="style-guide">
-        <div class="container">
-            <h2 class="section-title-2" style="color: #fff; margin-bottom: 1rem;">Tecnologias usadas</h2>
-            <p>Um código simples, organizado e fácil de manter, só com HTML e CSS.</p>
-            
-            <div class="tech-tags">
-                <span class="tag">HTML5 Semântico</span>
-                <span class="tag">CSS Grid</span>
-                <span class="tag">Flexbox</span>
-                <span class="tag">Media Queries (Responsivo)</span>
-                <span class="tag">Gradientes e Clip-path</span>
-                <span class="tag">Transições</span>
-            </div>
+.btn-inverse {
+    border: 2px solid #fff;
+    color: #fff;
+}
 
-            <div style="margin-top: 4rem;">
-                <a href="https://github.com/guigamer14" target="_blank" class="btn btn-inverse">Código no GitHub</a>
-            </div>
-        </div>
-    </section>
+.btn-inverse:hover {
+    background-color: #fff;
+    color: #02aab0;
+}
 
-    <!-- NAVIGATION -->
-    <nav>
-        <div class="container">
-            <a href="index.html" class="back-link">&larr; Voltar ao início</a>
-        </div>
-    </nav>
+/* --- Navigation --- */
+nav {
+    padding: 2rem 0;
+    background: #fff;
+}
 
-    <!-- FOOTER -->
-    <footer>
-        <a rel="noreferrer" href="#top" class="back-to-top">
-            <i class="fa fa-2x fa-angle-up" aria-hidden="true"></i>
-        </a>
-        <div class="container">
-            <p>&copy; 2026 - Portfolio Guilherme Tavares</p>
-        </div>
-    </footer>
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-</body>
-</html>
+.back-link {
+    text-decoration: none;
+    font-weight: bold;
+    color: #02aab0;
+    transition: color 0.3s;
+}
+
+.back-link:hover {
+    color: #333;
+}
+
+/* --- Sticky Navigation Menu --- */
+.main-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100; /* Keeps it safely above everything, including your fading hero */
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px); /* Smooth frosted-glass effect */
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #02aab0; /* Turns teal on hover to match your theme */
+}
+
+/* --- Hero & Header Sections --- */
+#hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: #fff;
+
+    /*position: sticky;*/
+    position: sticky;
+    top: 0;
+    z-index: 1; /* Keeps it behind the oncoming sections */
+    will-change: transform, opacity; /* Optimizes browser performance */
+}
+
+.hero-spacer {
+    height: 100vh;
+
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+#project-header {
+    padding: 4rem 0;
+    background: #f9f9f9;
+    border-bottom: 1px solid #eee;
+}
+
+.project-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.project-tagline {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 700px;
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- Section Commons --- */
+section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 4rem;
+    text-transform: uppercase;
+    position: relative;
+    text-align: center;
+}
+
+.section-title-2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+    position: relative;
+}
+
+/* --- Content Layouts --- */
+.grid-2col {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* --- About Section --- */
+#about {
+    position: relative;
+    z-index: 2; /* Ensures it rolls over the hero section */
+
+    clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    color: #fff;
+    padding-bottom: 20%;
+}
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: block;
+    margin: 0 auto;
+}
+
+.about-info p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+/* --- Projects Section --- */
+#projects {
+    position: relative;
+    z-index: 2;
+    background: #fff;
+}
+
+.project-row {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    margin-bottom: 6rem;
+    align-items: center;
+}
+
+.project-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-info p {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.project-image {
+    background: #f3f3f3;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-image:hover {
+    transform: translateY(-5px);
+}
+
+.project-image img {
+    width: 100%;
+    border-radius: 3px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Hardware Specs / List --- */
+.spec-list {
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.spec-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.spec-list li strong {
+    color: #02aab0;
+}
+
+/* --- Banner Section --- */
+.gradient-banner {
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    color: #fff;
+}
+
+/* --- Showcase Media --- */
+.media-box {
+    background: #fff;
+    /*padding: 1.5rem;*/
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+.media-box2 {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    height: 100%;
+
+    /* Add these three lines to center the image */
+    display: flex;
+    align-items: center;     /* Centers vertically */
+
+}
+
+.media-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    display: block;
+}
+
+.media-box2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+
+}
+
+/* --- Web Project Layout Feature --- */
+.feature-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 5rem;
+}
+
+.feature-showcase.reverse {
+    direction: rtl;
+}
+
+.feature-showcase.reverse .feature-text {
+    direction: ltr;
+}
+
+.browser-mockup {
+    background: #f3f3f3;
+    border-top: 20px solid #e0e0e0;
+    border-radius: 6px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Small fake browser buttons */
+.browser-mockup::before {
+    content: '';
+    position: absolute;
+    top: -14px;
+    left: 10px;
+    width: 8px;
+    height: 8px;
+    border-radius: 5px;
+    background: #ff5f56;
+    box-shadow: 15px 0 0 #ffbd2e, 30px 0 0 #27c93f;
+}
+
+.browser-mockup img {
+    width: 100%;
+    display: block;
+}
+
+/* --- Style Palette Section --- */
+#style-guide {
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    color: #fff;
+    text-align: center;
+}
+
+.tech-tags {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background: rgba(255,255,255,0.2);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* --- Contact Section --- */
+#contact {
+    clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
+    background: linear-gradient(135deg, #02aab0 0%, #00cdac 100%);
+    color: #fff;
+    text-align: center;
+    padding: 7rem 0;
+    z-index: 2;
+    position: relative;
+}
+
+#contact p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 3rem 0;
+    z-index: 2;
+    position: relative;
+}
+
+.back-to-top i {
+    color: #fff;
+    margin: 0.1rem 0 2.6rem;
+    transition: all .2s ease-in;
+    font-size: 10vh;
+}
+
+.back-to-top i:hover {
+    color: #00cdac;
+    transform: translateY(-5px);
+} 
+
+.social-links {
+    margin-bottom: 1.5rem;
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+.social-links a i {
+    height: 5rem;
+    width: 5rem;
+    color: #fff;
+    margin: 0 1rem;
+    font-size: xx-large;
+    transition: color 0.3s, transform 0.3s ease;
+}
+
+.social-links a i:hover {
+    color: #00cdac;
+    transform: translateY(-5px);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .project-title { font-size: 2.2rem; }
+    .grid-2col { grid-template-columns: 1fr; gap: 2.5rem; }
+    .hero-title { font-size: 2.5rem; }
+    .about-wrapper, .project-row { grid-template-columns: 1fr; gap: 2rem; }
+    .project-row { margin-bottom: 4rem; }
+    #contact { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+    #about { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+    .feature-showcase, .feature-showcase.reverse { grid-template-columns: 1fr; direction: ltr; gap: 2rem; }
+    .nav-links {
+        gap: 1rem;
+    }
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+}

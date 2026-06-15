@@ -3,21 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto mBot | Guilherme Tavares</title>
+    <title>Projeto HTML | Guilherme Tavares</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
 
-    <!-- NAVIGATION --
+    <!-- NAVIGATION 
     <nav>
         <div class="container">
             <a href="index.html" class="back-link">&larr; Back to Portfolio</a>
         </div>
-    </nav>-->
+    </nav> -->
 
-        <!-- NAVIGATION MENU -->
+            
+    <!-- NAVIGATION MENU -->
     <nav class="main-nav">
         <div class="container nav-container">
             <div class="nav-logo">
@@ -25,63 +26,79 @@
             </div>
             <ul class="nav-links">
                 <li><a href="index.html#top">Entrada</a></li>
-                <li><a href="#overview">mBot</a></li>
-                <li><a href="#spec">Como funciona</a></li>
-                <li><a href="project2.html">Projeto HTML</a></li>
+                <li><a href="#project-header">Apresentação</a></li>
+                <li><a href="#features">Funcionalidades</a></li>
+                <li><a href="#style-guide">Tecnologias</a></li>
+                <li><a href="project1.html">Projeto mBot</a></li>
             </ul>
         </div>
     </nav>
 
     <!-- PROJECT HEADER -->
     <header id="project-header">
-        <br>
         <div class="container">
-            <h1 class="project-title">mBot <span class="text-gradient">robô que se desvia de obstáculos</span></h1>
-            <p class="project-tagline">Um robô educativo programado em blocos para andar sozinho e evitar obstáculos, apresentado a alunos do 3.º ano.</p>
+            <br>
+        </div>
+        <div class="container">
+            <h1 class="project-title">Página de <span class="text-gradient">Portefólio em HTML e CSS</span></h1>
+            <p class="project-tagline">Um site pessoal e responsivo, feito de raiz só com HTML e CSS, sem usar frameworks.</p>
         </div>
     </header>
 
-    <!-- OVERVIEW SECTION -->
-    <section id="overview">
+    <!-- DETAIL FEATURES -->
+    <section id="features">
+        <div class="container" >
+            
+            <!-- Feature 1 -->
+            <div class="feature-showcase" id="grid">
+                <div class="feature-text">
+                    <h2 class="section-title-2">Estrutura com CSS Grid</h2>
+                    <p style="margin-bottom: 1.5rem;">Usei o CSS Grid e o Flexbox para organizar as várias secções da página, de forma a que os conteúdos fiquem bem alinhados no computador e se reorganizem sozinhos em ecrãs mais pequenos.</p>
+                    <p>Não usei nenhuma framework nem biblioteca externa, por isso o site fica leve e fui eu a escrever todo o código.</p>
+                </div>
+                <div class="browser-mockup">
+                    <!-- Replace with screenshot of your web layout -->
+                    <img src="images/css-grid.png" alt="Desktop Mockup">
+                </div>
+            </div>
+
+            <!-- Feature 2 (Reversed layout) -->
+            <div class="feature-showcase reverse" id="flex">
+                <div class="feature-text">
+                    <h2 class="section-title-2">Design Responsivo</h2>
+                    <p style="margin-bottom: 1.5rem;">O site adapta-se ao tamanho do ecrã com media queries do CSS. A versão base está feita para computador e, quando o ecrã fica mais pequeno (telemóvel), as secções que estavam lado a lado passam a ficar umas por baixo das outras.</p>
+                    <p>Os tamanhos de letra usam unidades relativas (rem), por isso o texto também se ajusta e continua legível em ecrãs mais pequenos.</p>
+                </div>
+                <div class="browser-mockup">
+                    <!-- Replace with responsive / mobile view screenshot -->
+                    <img src="images/responsive.jpg" alt="Mobile Mockup">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECH SPECS / STYLE GUIDE -->
+    <section id="style-guide">
         <div class="container">
-            <div class="grid-2col">
-                <div>
-                    <h2 class="section-title-2">mBot</h2>
-                    <p style="margin-bottom: 1.5rem;">O mBot é um robô educacional da Makeblock, criado para ensinar programação, eletrónica e robótica a crianças e iniciantes de forma lúdica. Através da metodologia STEAM (Ciência, Tecnologia, Engenharia, Artes e Matemática), permite que qualquer pessoa construa e programe o seu próprio robô de raiz.</p>
-                    <p>Para este trabalho, programei o mBot2 para andar sozinho e usar o sensor de ultrassons para detetar obstáculos. No fim, apresentámos o robô a turmas do 3.º ano da Escola Básica Alice Vieira, onde explicámos como funcionava e os mais novos puderam vê-lo a mexer-se.</p>
-                </div>
-                <div class="media-box">
-                    <!-- Replace with an actual image of your mBot -->
-                    <img src="images/MakeBlock-mBot2-4.webp" alt="mBot Robot Setup">
-                </div>
+            <h2 class="section-title-2" style="color: #fff; margin-bottom: 1rem;">Tecnologias usadas</h2>
+            <p>Um código simples, organizado e fácil de manter, só com HTML e CSS.</p>
+            
+            <div class="tech-tags">
+                <span class="tag">HTML5 Semântico</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Flexbox</span>
+                <span class="tag">Media Queries (Responsivo)</span>
+                <span class="tag">Gradientes e Clip-path</span>
+                <span class="tag">Transições</span>
+            </div>
+
+            <div style="margin-top: 4rem;">
+                <a href="https://github.com/guigamer14" target="_blank" class="btn btn-inverse">Código no GitHub</a>
             </div>
         </div>
     </section>
 
-    <!-- TECHNICAL SPECIFICATIONS (GRADIENT BANNER) -->
-    <section  id="spec" class="gradient-banner">
-        <div class="container">
-            <div class="grid-2col">
-                <div class="media-box2" style="color: #333;">
-                    <!-- Replace with a snippet of blockly code or Arduino IDE C++ code -->
-                    <img src="images/mBot_code.png" alt="Code Logic Screenshot">
-                </div>
-                <div>
-                    <h2 class="section-title-2" style="color: #fff;">Como funciona</h2>
-                    <p>O mBot2 é controlado pela placa CyberPi e foi programado em blocos no mBlock. Quando carrego no botão A, o robô começa a andar: se não tiver nada à frente, anda mais depressa (100 RPM); se detetar um objeto a menos de 20 cm, vira 90° para a esquerda para o evitar; se detetar algo mas com alguma distância, abranda (50 RPM). O botão B serve para parar o robô.</p>
-                    
-                    <ul class="spec-list">
-                        <li><span></span> <strong style="color: #fff;">Sensor de ultrassons — mede a distância aos obstáculos</strong></li>
-                        <li><span></span> <strong style="color: #fff;">2 motores com encoder — controlam a velocidade em RPM</strong></li>
-                        <li><span></span> <strong style="color: #fff;">Botões A e B — iniciar e parar</strong></li>
-                        <li><span></span> <strong style="color: #fff;">Programado em blocos no mBlock</strong></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    
     <!-- NAVIGATION -->
     <nav>
         <div class="container">
